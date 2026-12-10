@@ -46,6 +46,13 @@ export default function GameHeader({
                 </span>
             </div>
 
+            <p className="mt-2 text-sm">
+                <span className="text-slate-950 dark:text-slate-400">Join code:</span>{" "}
+                <span className="select-all font-mono font-bold tracking-widest">
+                    {gameRoom.joinCode}
+                </span>
+            </p>
+
             <div className="mt-3 flex flex-wrap justify-center gap-2 text-xs">
                 {currentPlayer && (
                     <span className="rounded-full bg-slate-100 px-2.5 py-1 font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300">

@@ -74,6 +74,13 @@ export default function MobileGameView({
                     <span className="text-slate-500 dark:text-slate-400">You:</span>
                     <span className="font-semibold">{me?.displayName ?? "Unknown"}</span>
                 </div>
+
+                <p className="mt-2 text-sm">
+                    <span className="text-slate-500 dark:text-slate-400">Join code:</span>{" "}
+                    <span className="select-all font-mono font-bold tracking-widest">
+                        {gameRoom.joinCode}
+                    </span>
+                </p>
             </header>
 
             {error && (

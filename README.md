@@ -19,6 +19,7 @@ The game is currently built as a full-stack web app with a C# ASP.NET Core backe
 - Full deck mode toggle
 - Dynamic tile setup based on player count
 - Game end screen with player statistics
+- Game end photos, one per player
 - Player-specific drink totals
 - Dragon count per player
 - Room/player reconnect handling using localStorage
@@ -275,6 +276,18 @@ A game can end in different ways:
 When the game ends normally or by blocked state, players are redirected to the game end page.
 
 When the game is aborted, players are redirected back to the start page.
+
+## Game End Photos
+
+After a game, each player is asked to take a picture for the results page. Photos are stored in a private Vercel Blob store and served through `app/api/games/[gameId]/photos`. Players can add or retake their photo for 24 hours after the game.
+
+To set it up, create a Blob store with **Private** access in the Vercel project's Storage tab, connect it to the project, and redeploy. For local development, connect the store to the Development environment too, then run this from the frontend folder:
+
+```bash
+vercel env pull
+```
+
+Without a connected store, the game end page works as usual but leaves the photo section out.
 
 ## Test Tiles
 

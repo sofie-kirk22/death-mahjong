@@ -5,6 +5,7 @@ import { useParams, useRouter } from "next/navigation";
 import { getCompletedGame, getRoom } from "@/lib/api";
 import AppNav from "@/components/AppNav";
 import DrinkCountDisplay from "@/components/DrinkCountDisplay";
+import GamePhotos from "@/components/GamePhotos";
 
 export default function GameEndPage() {
     const params = useParams<{ roomId: string }>();
@@ -116,6 +117,12 @@ export default function GameEndPage() {
                             <p className="font-mono text-2xl font-semibold">{duration}</p>
                         </div>
                     </header>
+
+                    <GamePhotos
+                        gameId={roomId}
+                        endedAt={gameRoom.endedAt}
+                        players={playerSummaries}
+                    />
 
                     <section className="grid gap-4 md:grid-cols-2">
                         {winner && (

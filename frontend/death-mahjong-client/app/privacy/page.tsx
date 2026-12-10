@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: "Privacy Policy for Death Mahjong",
 };
 
-const LAST_UPDATED = "September 7, 2026";
+const LAST_UPDATED = "December 10, 2026";
 const CONTACT_EMAIL = "sofiefeline64@gmail.com";
 
 export default function PrivacyPage() {
@@ -70,6 +70,13 @@ export default function PrivacyPage() {
                   leaderboards and game history can be shown.
                 </li>
                 <li>
+                  <strong>Optional photos.</strong> After a game you can
+                  choose to add a photo to the results page. Photos are only
+                  uploaded if you confirm them, and anyone who opens that
+                  game&apos;s results can see them. Location and other
+                  metadata is removed before upload.
+                </li>
+                <li>
                   <strong>Local device storage.</strong>{" "}
                   The app stores your
                   current room ID, player ID, and join code in your
@@ -119,7 +126,7 @@ export default function PrivacyPage() {
                 deliver the service (not for their own marketing purposes):
               </p>
               <ul>
-                <li>Vercel &ndash; hosts the website/frontend</li>
+                <li>Vercel &ndash; hosts the website/frontend and stores photos</li>
                 <li>Railway &ndash; hosts the backend server</li>
                 <li>Neon &ndash; hosts the database</li>
               </ul>
@@ -128,9 +135,10 @@ export default function PrivacyPage() {
             <section>
               <h2>Data Retention &amp; Deletion</h2>
               <p>
-                Game history and profile data are kept so statistics and
-                leaderboards continue to work. If you&apos;d like your
-                display name, profile, or game history deleted, email{" "}
+                Game history, photos, and profile data are kept so statistics,
+                leaderboards, and past results continue to work. If you&apos;d
+                like your display name, profile, photos, or game history
+                deleted, email{" "}
                 <a
                   className="text-red-700 underline dark:text-red-400"
                   href={`mailto:${CONTACT_EMAIL}`}
